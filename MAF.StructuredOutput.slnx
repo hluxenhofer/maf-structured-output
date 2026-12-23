@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="src/MAF.StructuredOutput.AGUIServer/MAF.StructuredOutput.AGUIServer.csproj" Id="e69c8b99-72aa-4ee7-abd7-bc4406d1ba3f" />
+  <Project Path="src/MAF.StructuredOutput.AppHost/MAF.StructuredOutput.AppHost.csproj" />
+  <Project Path="src/MAF.StructuredOutput.ServiceDefaults/MAF.StructuredOutput.ServiceDefaults.csproj" />
+</Solution>

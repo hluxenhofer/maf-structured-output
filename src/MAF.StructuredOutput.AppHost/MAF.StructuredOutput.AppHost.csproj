@@ -1,0 +1,19 @@
+﻿<Project Sdk="Aspire.AppHost.Sdk/17.0.2">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AspireUseCliBundle>true</AspireUseCliBundle>
+    <UserSecretsId>87e26b95-5d55-4239-9bbc-be7b9b779a47</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.Dotnet" />
+    <PackageReference Include="Aspire.Hosting.Foundry" />
+    <PackageReference Include="Aspire.Hosting.JavaScript" />
+    <PackageReference Include="YamlDotNet" />
+  </ItemGroup>
+
+</Project>

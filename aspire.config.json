@@ -1,0 +1,8 @@
+{
+  "appHost": {
+    "path": "src/MAF.StructuredOutput.AppHost/MAF.StructuredOutput.AppHost.csproj"
+  },
+  "sdk": {
+    "version": "17.0.2"
+  }
+}

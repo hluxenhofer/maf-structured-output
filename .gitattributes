@@ -1,0 +1,17 @@
+# Textdateien automatisch erkennen, im Repo immer LF
+* text=auto
+
+# Brauchen immer LF (auch unter Windows)
+*.sh   text eol=lf
+
+# Brauchen immer CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Binärdateien nie anfassen
+*.png  binary
+*.jpg  binary
+*.ico  binary
+*.pdf  binary
+# GIFs: never touch
+*.gif  binary

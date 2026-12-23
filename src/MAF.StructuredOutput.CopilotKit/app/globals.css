@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---- Data viz tokens (light + dark) ---- */
+.viz-root {
+  color-scheme: light;
+  --viz-surface: #ffffff;
+  --viz-ink: #191919;
+  --viz-ink-2: #666666;
+  --viz-grid: #e7e7e7;
+  --viz-border: rgba(11, 11, 11, 0.1);
+  --viz-good: #006c10;
+  --viz-critical: #dc3c3d;
+  --viz-mark: #fff0b3;
+  --viz-s1: #257de0;
+  --viz-s4: #f2a600;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--viz-ink);
+  background: var(--viz-surface);
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    color-scheme: dark;
+    --viz-surface: #191919; --viz-ink: #efefef; --viz-ink-2: #9c9c9c;
+    --viz-grid: #303030; --viz-border: rgba(255, 255, 255, 0.1);
+    --viz-good: #53c556; --viz-mark: rgba(242, 166, 0, 0.28);
+    --viz-s1: #338ced; --viz-s4: #d28e05;
+  }
+}
+.viz-root :focus-visible { outline: 2px solid var(--viz-s1); outline-offset: 2px; }
